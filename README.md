@@ -1,5 +1,11 @@
 # monaco-yaml-inline
 
+[![npm version](https://img.shields.io/npm/v/monaco-yaml-inline?logo=npm&color=cb0000)](https://www.npmjs.com/package/monaco-yaml-inline)
+[![npm downloads](https://img.shields.io/npm/dm/monaco-yaml-inline?logo=npm&color=cb0000)](https://www.npmjs.com/package/monaco-yaml-inline)
+[![license](https://img.shields.io/npm/l/monaco-yaml-inline)](LICENSE)
+[![typescript](https://img.shields.io/badge/typescript-5.9.3-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![release](https://img.shields.io/github/actions/workflow/status/bitofsky/monaco-yaml-inline/release.yml?label=release)](https://github.com/bitofsky/monaco-yaml-inline/actions/workflows/release.yml)
+
 `monaco-yaml-inline` is a **non‑worker** alternative to [monaco-yaml](https://github.com/remcohaszing/monaco-yaml).
 It respects and follows the monaco-yaml API surface and behavior, but runs the YAML language
 service **inline on the main thread** instead of using a Web Worker.
